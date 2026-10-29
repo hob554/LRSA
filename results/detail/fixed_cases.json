@@ -1,0 +1,959 @@
+[
+  {
+    "category": "bagel",
+    "path": "bagel/test/good/xyz/000.tiff",
+    "reason": "first_normal_manifest_order",
+    "seed": 42,
+    "display": "score/normal-validation threshold, clipped at 2; GT outline white",
+    "G640": {
+      "path": "bagel/test/good/xyz/000.tiff",
+      "label": 0,
+      "image_score": 1.1048117876052856,
+      "normal_fpr": 0.0032710960504267537,
+      "pro": {
+        "small": null,
+        "medium": null,
+        "large": null,
+        "non_small": null
+      },
+      "gt_outside_valid": 0
+    },
+    "L640": {
+      "path": "bagel/test/good/xyz/000.tiff",
+      "label": 0,
+      "image_score": 1.1127454042434692,
+      "normal_fpr": 0.0038495557056647993,
+      "pro": {
+        "small": null,
+        "medium": null,
+        "large": null,
+        "non_small": null
+      },
+      "gt_outside_valid": 0
+    }
+  },
+  {
+    "category": "bagel",
+    "path": "bagel/test/combined/xyz/000.tiff",
+    "reason": "first_anomaly_manifest_order",
+    "seed": 42,
+    "display": "score/normal-validation threshold, clipped at 2; GT outline white",
+    "G640": {
+      "path": "bagel/test/combined/xyz/000.tiff",
+      "label": 1,
+      "image_score": 1.2910815477371216,
+      "normal_fpr": null,
+      "pro": {
+        "small": null,
+        "medium": 0.859021198236952,
+        "large": 0.5198768197088466,
+        "non_small": 0.7459730720609169
+      },
+      "gt_outside_valid": 761
+    },
+    "L640": {
+      "path": "bagel/test/combined/xyz/000.tiff",
+      "label": 1,
+      "image_score": 1.2552742958068848,
+      "normal_fpr": null,
+      "pro": {
+        "small": null,
+        "medium": 0.8432780534023494,
+        "large": 0.5463325867861142,
+        "non_small": 0.7442962311969378
+      },
+      "gt_outside_valid": 761
+    }
+  },
+  {
+    "category": "bagel",
+    "path": "bagel/test/crack/xyz/011.tiff",
+    "reason": "lowest_LRSA_L640_seed42_fixed_threshold_region_recall; descriptive failure selection",
+    "seed": 42,
+    "display": "score/normal-validation threshold, clipped at 2; GT outline white",
+    "G640": {
+      "path": "bagel/test/crack/xyz/011.tiff",
+      "label": 1,
+      "image_score": 1.2534350156784058,
+      "normal_fpr": null,
+      "pro": {
+        "small": null,
+        "medium": null,
+        "large": 0.13349112426035503,
+        "non_small": 0.13349112426035503
+      },
+      "gt_outside_valid": 4234
+    },
+    "L640": {
+      "path": "bagel/test/crack/xyz/011.tiff",
+      "label": 1,
+      "image_score": 1.2523554563522339,
+      "normal_fpr": null,
+      "pro": {
+        "small": null,
+        "medium": null,
+        "large": 0.18461538461538463,
+        "non_small": 0.18461538461538463
+      },
+      "gt_outside_valid": 4234
+    }
+  },
+  {
+    "category": "cable_gland",
+    "path": "cable_gland/test/good/xyz/000.tiff",
+    "reason": "first_normal_manifest_order",
+    "seed": 42,
+    "display": "score/normal-validation threshold, clipped at 2; GT outline white",
+    "G640": {
+      "path": "cable_gland/test/good/xyz/000.tiff",
+      "label": 0,
+      "image_score": 1.1720491647720337,
+      "normal_fpr": 0.011218675447071117,
+      "pro": {
+        "small": null,
+        "medium": null,
+        "large": null,
+        "non_small": null
+      },
+      "gt_outside_valid": 0
+    },
+    "L640": {
+      "path": "cable_gland/test/good/xyz/000.tiff",
+      "label": 0,
+      "image_score": 1.1680375337600708,
+      "normal_fpr": 0.010361008694966383,
+      "pro": {
+        "small": null,
+        "medium": null,
+        "large": null,
+        "non_small": null
+      },
+      "gt_outside_valid": 0
+    }
+  },
+  {
+    "category": "cable_gland",
+    "path": "cable_gland/test/bent/xyz/000.tiff",
+    "reason": "first_anomaly_manifest_order",
+    "seed": 42,
+    "display": "score/normal-validation threshold, clipped at 2; GT outline white",
+    "G640": {
+      "path": "cable_gland/test/bent/xyz/000.tiff",
+      "label": 1,
+      "image_score": 1.193494439125061,
+      "normal_fpr": null,
+      "pro": {
+        "small": null,
+        "medium": 0.06,
+        "large": null,
+        "non_small": 0.06
+      },
+      "gt_outside_valid": 13
+    },
+    "L640": {
+      "path": "cable_gland/test/bent/xyz/000.tiff",
+      "label": 1,
+      "image_score": 1.1740590333938599,
+      "normal_fpr": null,
+      "pro": {
+        "small": null,
+        "medium": 0.29555555555555557,
+        "large": null,
+        "non_small": 0.29555555555555557
+      },
+      "gt_outside_valid": 13
+    }
+  },
+  {
+    "category": "cable_gland",
+    "path": "cable_gland/test/bent/xyz/009.tiff",
+    "reason": "lowest_LRSA_L640_seed42_fixed_threshold_region_recall; descriptive failure selection",
+    "seed": 42,
+    "display": "score/normal-validation threshold, clipped at 2; GT outline white",
+    "G640": {
+      "path": "cable_gland/test/bent/xyz/009.tiff",
+      "label": 1,
+      "image_score": 1.1743309497833252,
+      "normal_fpr": null,
+      "pro": {
+        "small": null,
+        "medium": 0.021367521367521368,
+        "large": null,
+        "non_small": 0.021367521367521368
+      },
+      "gt_outside_valid": 39
+    },
+    "L640": {
+      "path": "cable_gland/test/bent/xyz/009.tiff",
+      "label": 1,
+      "image_score": 1.1851342916488647,
+      "normal_fpr": null,
+      "pro": {
+        "small": null,
+        "medium": 0.0,
+        "large": null,
+        "non_small": 0.0
+      },
+      "gt_outside_valid": 39
+    }
+  },
+  {
+    "category": "carrot",
+    "path": "carrot/test/good/xyz/000.tiff",
+    "reason": "first_normal_manifest_order",
+    "seed": 42,
+    "display": "score/normal-validation threshold, clipped at 2; GT outline white",
+    "G640": {
+      "path": "carrot/test/good/xyz/000.tiff",
+      "label": 0,
+      "image_score": 1.2583364248275757,
+      "normal_fpr": 0.01901821166768479,
+      "pro": {
+        "small": null,
+        "medium": null,
+        "large": null,
+        "non_small": null
+      },
+      "gt_outside_valid": 0
+    },
+    "L640": {
+      "path": "carrot/test/good/xyz/000.tiff",
+      "label": 0,
+      "image_score": 1.2954041957855225,
+      "normal_fpr": 0.01979771176949705,
+      "pro": {
+        "small": null,
+        "medium": null,
+        "large": null,
+        "non_small": null
+      },
+      "gt_outside_valid": 0
+    }
+  },
+  {
+    "category": "carrot",
+    "path": "carrot/test/combined/xyz/000.tiff",
+    "reason": "first_anomaly_manifest_order",
+    "seed": 42,
+    "display": "score/normal-validation threshold, clipped at 2; GT outline white",
+    "G640": {
+      "path": "carrot/test/combined/xyz/000.tiff",
+      "label": 1,
+      "image_score": 1.4340126514434814,
+      "normal_fpr": null,
+      "pro": {
+        "small": null,
+        "medium": 0.6969563060580896,
+        "large": null,
+        "non_small": 0.6969563060580896
+      },
+      "gt_outside_valid": 516
+    },
+    "L640": {
+      "path": "carrot/test/combined/xyz/000.tiff",
+      "label": 1,
+      "image_score": 1.478527545928955,
+      "normal_fpr": null,
+      "pro": {
+        "small": null,
+        "medium": 0.7461687440659595,
+        "large": null,
+        "non_small": 0.7461687440659595
+      },
+      "gt_outside_valid": 516
+    }
+  },
+  {
+    "category": "carrot",
+    "path": "carrot/test/crack/xyz/008.tiff",
+    "reason": "lowest_LRSA_L640_seed42_fixed_threshold_region_recall; descriptive failure selection",
+    "seed": 42,
+    "display": "score/normal-validation threshold, clipped at 2; GT outline white",
+    "G640": {
+      "path": "carrot/test/crack/xyz/008.tiff",
+      "label": 1,
+      "image_score": 1.4546464681625366,
+      "normal_fpr": null,
+      "pro": {
+        "small": null,
+        "medium": 0.1909840038778478,
+        "large": null,
+        "non_small": 0.1909840038778478
+      },
+      "gt_outside_valid": 1132
+    },
+    "L640": {
+      "path": "carrot/test/crack/xyz/008.tiff",
+      "label": 1,
+      "image_score": 1.376085638999939,
+      "normal_fpr": null,
+      "pro": {
+        "small": null,
+        "medium": 0.2423654871546292,
+        "large": null,
+        "non_small": 0.2423654871546292
+      },
+      "gt_outside_valid": 1132
+    }
+  },
+  {
+    "category": "cookie",
+    "path": "cookie/test/good/xyz/000.tiff",
+    "reason": "first_normal_manifest_order",
+    "seed": 42,
+    "display": "score/normal-validation threshold, clipped at 2; GT outline white",
+    "G640": {
+      "path": "cookie/test/good/xyz/000.tiff",
+      "label": 0,
+      "image_score": 1.1829742193222046,
+      "normal_fpr": 0.009975633721519434,
+      "pro": {
+        "small": null,
+        "medium": null,
+        "large": null,
+        "non_small": null
+      },
+      "gt_outside_valid": 0
+    },
+    "L640": {
+      "path": "cookie/test/good/xyz/000.tiff",
+      "label": 0,
+      "image_score": 1.1816898584365845,
+      "normal_fpr": 0.010667406908038229,
+      "pro": {
+        "small": null,
+        "medium": null,
+        "large": null,
+        "non_small": null
+      },
+      "gt_outside_valid": 0
+    }
+  },
+  {
+    "category": "cookie",
+    "path": "cookie/test/combined/xyz/000.tiff",
+    "reason": "first_anomaly_manifest_order",
+    "seed": 42,
+    "display": "score/normal-validation threshold, clipped at 2; GT outline white",
+    "G640": {
+      "path": "cookie/test/combined/xyz/000.tiff",
+      "label": 1,
+      "image_score": 1.3040614128112793,
+      "normal_fpr": null,
+      "pro": {
+        "small": null,
+        "medium": 0.5757011388309523,
+        "large": null,
+        "non_small": 0.5757011388309523
+      },
+      "gt_outside_valid": 274
+    },
+    "L640": {
+      "path": "cookie/test/combined/xyz/000.tiff",
+      "label": 1,
+      "image_score": 1.2786234617233276,
+      "normal_fpr": null,
+      "pro": {
+        "small": null,
+        "medium": 0.6503826457218482,
+        "large": null,
+        "non_small": 0.6503826457218482
+      },
+      "gt_outside_valid": 274
+    }
+  },
+  {
+    "category": "cookie",
+    "path": "cookie/test/crack/xyz/006.tiff",
+    "reason": "lowest_LRSA_L640_seed42_fixed_threshold_region_recall; descriptive failure selection",
+    "seed": 42,
+    "display": "score/normal-validation threshold, clipped at 2; GT outline white",
+    "G640": {
+      "path": "cookie/test/crack/xyz/006.tiff",
+      "label": 1,
+      "image_score": 1.165165901184082,
+      "normal_fpr": null,
+      "pro": {
+        "small": null,
+        "medium": null,
+        "large": 0.06498763211153587,
+        "non_small": 0.06498763211153587
+      },
+      "gt_outside_valid": 1207
+    },
+    "L640": {
+      "path": "cookie/test/crack/xyz/006.tiff",
+      "label": 1,
+      "image_score": 1.1293368339538574,
+      "normal_fpr": null,
+      "pro": {
+        "small": null,
+        "medium": null,
+        "large": 0.03710366539239937,
+        "non_small": 0.03710366539239937
+      },
+      "gt_outside_valid": 1207
+    }
+  },
+  {
+    "category": "dowel",
+    "path": "dowel/test/good/xyz/000.tiff",
+    "reason": "first_normal_manifest_order",
+    "seed": 42,
+    "display": "score/normal-validation threshold, clipped at 2; GT outline white",
+    "G640": {
+      "path": "dowel/test/good/xyz/000.tiff",
+      "label": 0,
+      "image_score": 1.1505355834960938,
+      "normal_fpr": 0.010255924170616115,
+      "pro": {
+        "small": null,
+        "medium": null,
+        "large": null,
+        "non_small": null
+      },
+      "gt_outside_valid": 0
+    },
+    "L640": {
+      "path": "dowel/test/good/xyz/000.tiff",
+      "label": 0,
+      "image_score": 1.1671069860458374,
+      "normal_fpr": 0.00865086887835703,
+      "pro": {
+        "small": null,
+        "medium": null,
+        "large": null,
+        "non_small": null
+      },
+      "gt_outside_valid": 0
+    }
+  },
+  {
+    "category": "dowel",
+    "path": "dowel/test/bent/xyz/000.tiff",
+    "reason": "first_anomaly_manifest_order",
+    "seed": 42,
+    "display": "score/normal-validation threshold, clipped at 2; GT outline white",
+    "G640": {
+      "path": "dowel/test/bent/xyz/000.tiff",
+      "label": 1,
+      "image_score": 1.2706973552703857,
+      "normal_fpr": null,
+      "pro": {
+        "small": null,
+        "medium": 0.7313084112149533,
+        "large": null,
+        "non_small": 0.7313084112149533
+      },
+      "gt_outside_valid": 34
+    },
+    "L640": {
+      "path": "dowel/test/bent/xyz/000.tiff",
+      "label": 1,
+      "image_score": 1.3774900436401367,
+      "normal_fpr": null,
+      "pro": {
+        "small": null,
+        "medium": 0.8107476635514018,
+        "large": null,
+        "non_small": 0.8107476635514018
+      },
+      "gt_outside_valid": 34
+    }
+  },
+  {
+    "category": "dowel",
+    "path": "dowel/test/bent/xyz/009.tiff",
+    "reason": "lowest_LRSA_L640_seed42_fixed_threshold_region_recall; descriptive failure selection",
+    "seed": 42,
+    "display": "score/normal-validation threshold, clipped at 2; GT outline white",
+    "G640": {
+      "path": "dowel/test/bent/xyz/009.tiff",
+      "label": 1,
+      "image_score": 1.2031686305999756,
+      "normal_fpr": null,
+      "pro": {
+        "small": null,
+        "medium": 0.0654911838790932,
+        "large": null,
+        "non_small": 0.0654911838790932
+      },
+      "gt_outside_valid": 8
+    },
+    "L640": {
+      "path": "dowel/test/bent/xyz/009.tiff",
+      "label": 1,
+      "image_score": 1.1968997716903687,
+      "normal_fpr": null,
+      "pro": {
+        "small": null,
+        "medium": 0.0,
+        "large": null,
+        "non_small": 0.0
+      },
+      "gt_outside_valid": 8
+    }
+  },
+  {
+    "category": "foam",
+    "path": "foam/test/good/xyz/000.tiff",
+    "reason": "first_normal_manifest_order",
+    "seed": 42,
+    "display": "score/normal-validation threshold, clipped at 2; GT outline white",
+    "G640": {
+      "path": "foam/test/good/xyz/000.tiff",
+      "label": 0,
+      "image_score": 1.1614179611206055,
+      "normal_fpr": 0.007470156763089502,
+      "pro": {
+        "small": null,
+        "medium": null,
+        "large": null,
+        "non_small": null
+      },
+      "gt_outside_valid": 0
+    },
+    "L640": {
+      "path": "foam/test/good/xyz/000.tiff",
+      "label": 0,
+      "image_score": 1.1499314308166504,
+      "normal_fpr": 0.007547560916412698,
+      "pro": {
+        "small": null,
+        "medium": null,
+        "large": null,
+        "non_small": null
+      },
+      "gt_outside_valid": 0
+    }
+  },
+  {
+    "category": "foam",
+    "path": "foam/test/color/xyz/000.tiff",
+    "reason": "first_anomaly_manifest_order",
+    "seed": 42,
+    "display": "score/normal-validation threshold, clipped at 2; GT outline white",
+    "G640": {
+      "path": "foam/test/color/xyz/000.tiff",
+      "label": 1,
+      "image_score": 1.2290197610855103,
+      "normal_fpr": null,
+      "pro": {
+        "small": 0.0,
+        "medium": 0.0,
+        "large": null,
+        "non_small": 0.0
+      },
+      "gt_outside_valid": 524
+    },
+    "L640": {
+      "path": "foam/test/color/xyz/000.tiff",
+      "label": 1,
+      "image_score": 1.204798698425293,
+      "normal_fpr": null,
+      "pro": {
+        "small": 0.0,
+        "medium": 0.0,
+        "large": null,
+        "non_small": 0.0
+      },
+      "gt_outside_valid": 524
+    }
+  },
+  {
+    "category": "peach",
+    "path": "peach/test/good/xyz/000.tiff",
+    "reason": "first_normal_manifest_order",
+    "seed": 42,
+    "display": "score/normal-validation threshold, clipped at 2; GT outline white",
+    "G640": {
+      "path": "peach/test/good/xyz/000.tiff",
+      "label": 0,
+      "image_score": 1.1701457500457764,
+      "normal_fpr": 0.006380436886400193,
+      "pro": {
+        "small": null,
+        "medium": null,
+        "large": null,
+        "non_small": null
+      },
+      "gt_outside_valid": 0
+    },
+    "L640": {
+      "path": "peach/test/good/xyz/000.tiff",
+      "label": 0,
+      "image_score": 1.207420825958252,
+      "normal_fpr": 0.008025601836711539,
+      "pro": {
+        "small": null,
+        "medium": null,
+        "large": null,
+        "non_small": null
+      },
+      "gt_outside_valid": 0
+    }
+  },
+  {
+    "category": "peach",
+    "path": "peach/test/combined/xyz/000.tiff",
+    "reason": "first_anomaly_manifest_order",
+    "seed": 42,
+    "display": "score/normal-validation threshold, clipped at 2; GT outline white",
+    "G640": {
+      "path": "peach/test/combined/xyz/000.tiff",
+      "label": 1,
+      "image_score": 1.261008381843567,
+      "normal_fpr": null,
+      "pro": {
+        "small": null,
+        "medium": 0.48507546830244563,
+        "large": null,
+        "non_small": 0.48507546830244563
+      },
+      "gt_outside_valid": 271
+    },
+    "L640": {
+      "path": "peach/test/combined/xyz/000.tiff",
+      "label": 1,
+      "image_score": 1.241400122642517,
+      "normal_fpr": null,
+      "pro": {
+        "small": null,
+        "medium": 0.6205438357976266,
+        "large": null,
+        "non_small": 0.6205438357976266
+      },
+      "gt_outside_valid": 271
+    }
+  },
+  {
+    "category": "peach",
+    "path": "peach/test/hole/xyz/004.tiff",
+    "reason": "lowest_LRSA_L640_seed42_fixed_threshold_region_recall; descriptive failure selection",
+    "seed": 42,
+    "display": "score/normal-validation threshold, clipped at 2; GT outline white",
+    "G640": {
+      "path": "peach/test/hole/xyz/004.tiff",
+      "label": 1,
+      "image_score": 1.2183380126953125,
+      "normal_fpr": null,
+      "pro": {
+        "small": null,
+        "medium": 0.3692077727952167,
+        "large": null,
+        "non_small": 0.3692077727952167
+      },
+      "gt_outside_valid": 228
+    },
+    "L640": {
+      "path": "peach/test/hole/xyz/004.tiff",
+      "label": 1,
+      "image_score": 1.127833366394043,
+      "normal_fpr": null,
+      "pro": {
+        "small": null,
+        "medium": 0.273542600896861,
+        "large": null,
+        "non_small": 0.273542600896861
+      },
+      "gt_outside_valid": 228
+    }
+  },
+  {
+    "category": "potato",
+    "path": "potato/test/good/xyz/000.tiff",
+    "reason": "first_normal_manifest_order",
+    "seed": 42,
+    "display": "score/normal-validation threshold, clipped at 2; GT outline white",
+    "G640": {
+      "path": "potato/test/good/xyz/000.tiff",
+      "label": 0,
+      "image_score": 1.2524055242538452,
+      "normal_fpr": 0.019096218562189012,
+      "pro": {
+        "small": null,
+        "medium": null,
+        "large": null,
+        "non_small": null
+      },
+      "gt_outside_valid": 0
+    },
+    "L640": {
+      "path": "potato/test/good/xyz/000.tiff",
+      "label": 0,
+      "image_score": 1.261343240737915,
+      "normal_fpr": 0.016268404946978496,
+      "pro": {
+        "small": null,
+        "medium": null,
+        "large": null,
+        "non_small": null
+      },
+      "gt_outside_valid": 0
+    }
+  },
+  {
+    "category": "potato",
+    "path": "potato/test/combined/xyz/000.tiff",
+    "reason": "first_anomaly_manifest_order",
+    "seed": 42,
+    "display": "score/normal-validation threshold, clipped at 2; GT outline white",
+    "G640": {
+      "path": "potato/test/combined/xyz/000.tiff",
+      "label": 1,
+      "image_score": 1.3293558359146118,
+      "normal_fpr": null,
+      "pro": {
+        "small": 0.9897084048027445,
+        "medium": 0.9723404255319149,
+        "large": null,
+        "non_small": 0.9723404255319149
+      },
+      "gt_outside_valid": 15
+    },
+    "L640": {
+      "path": "potato/test/combined/xyz/000.tiff",
+      "label": 1,
+      "image_score": 1.3758705854415894,
+      "normal_fpr": null,
+      "pro": {
+        "small": 0.9948542024013722,
+        "medium": 0.9872340425531915,
+        "large": null,
+        "non_small": 0.9872340425531915
+      },
+      "gt_outside_valid": 15
+    }
+  },
+  {
+    "category": "potato",
+    "path": "potato/test/contamination/xyz/020.tiff",
+    "reason": "lowest_LRSA_L640_seed42_fixed_threshold_region_recall; descriptive failure selection",
+    "seed": 42,
+    "display": "score/normal-validation threshold, clipped at 2; GT outline white",
+    "G640": {
+      "path": "potato/test/contamination/xyz/020.tiff",
+      "label": 1,
+      "image_score": 1.3548212051391602,
+      "normal_fpr": null,
+      "pro": {
+        "small": 0.7308781869688386,
+        "medium": null,
+        "large": null,
+        "non_small": null
+      },
+      "gt_outside_valid": 48
+    },
+    "L640": {
+      "path": "potato/test/contamination/xyz/020.tiff",
+      "label": 1,
+      "image_score": 1.3834280967712402,
+      "normal_fpr": null,
+      "pro": {
+        "small": 0.44192634560906513,
+        "medium": null,
+        "large": null,
+        "non_small": null
+      },
+      "gt_outside_valid": 48
+    }
+  },
+  {
+    "category": "rope",
+    "path": "rope/test/good/xyz/000.tiff",
+    "reason": "first_normal_manifest_order",
+    "seed": 42,
+    "display": "score/normal-validation threshold, clipped at 2; GT outline white",
+    "G640": {
+      "path": "rope/test/good/xyz/000.tiff",
+      "label": 0,
+      "image_score": 1.1721471548080444,
+      "normal_fpr": 0.007306211958467598,
+      "pro": {
+        "small": null,
+        "medium": null,
+        "large": null,
+        "non_small": null
+      },
+      "gt_outside_valid": 0
+    },
+    "L640": {
+      "path": "rope/test/good/xyz/000.tiff",
+      "label": 0,
+      "image_score": 1.1892974376678467,
+      "normal_fpr": 0.008402703186537772,
+      "pro": {
+        "small": null,
+        "medium": null,
+        "large": null,
+        "non_small": null
+      },
+      "gt_outside_valid": 0
+    }
+  },
+  {
+    "category": "rope",
+    "path": "rope/test/contamination/xyz/000.tiff",
+    "reason": "first_anomaly_manifest_order",
+    "seed": 42,
+    "display": "score/normal-validation threshold, clipped at 2; GT outline white",
+    "G640": {
+      "path": "rope/test/contamination/xyz/000.tiff",
+      "label": 1,
+      "image_score": 1.275223731994629,
+      "normal_fpr": null,
+      "pro": {
+        "small": 0.8827586206896552,
+        "medium": null,
+        "large": null,
+        "non_small": null
+      },
+      "gt_outside_valid": 9
+    },
+    "L640": {
+      "path": "rope/test/contamination/xyz/000.tiff",
+      "label": 1,
+      "image_score": 1.26432466506958,
+      "normal_fpr": null,
+      "pro": {
+        "small": 0.7862068965517242,
+        "medium": null,
+        "large": null,
+        "non_small": null
+      },
+      "gt_outside_valid": 9
+    }
+  },
+  {
+    "category": "rope",
+    "path": "rope/test/contamination/xyz/006.tiff",
+    "reason": "lowest_LRSA_L640_seed42_fixed_threshold_region_recall; descriptive failure selection",
+    "seed": 42,
+    "display": "score/normal-validation threshold, clipped at 2; GT outline white",
+    "G640": {
+      "path": "rope/test/contamination/xyz/006.tiff",
+      "label": 1,
+      "image_score": 1.1850097179412842,
+      "normal_fpr": null,
+      "pro": {
+        "small": 0.881578947368421,
+        "medium": null,
+        "large": null,
+        "non_small": null
+      },
+      "gt_outside_valid": 5
+    },
+    "L640": {
+      "path": "rope/test/contamination/xyz/006.tiff",
+      "label": 1,
+      "image_score": 1.172045350074768,
+      "normal_fpr": null,
+      "pro": {
+        "small": 0.19298245614035087,
+        "medium": null,
+        "large": null,
+        "non_small": null
+      },
+      "gt_outside_valid": 5
+    }
+  },
+  {
+    "category": "tire",
+    "path": "tire/test/good/xyz/000.tiff",
+    "reason": "first_normal_manifest_order",
+    "seed": 42,
+    "display": "score/normal-validation threshold, clipped at 2; GT outline white",
+    "G640": {
+      "path": "tire/test/good/xyz/000.tiff",
+      "label": 0,
+      "image_score": 1.1371560096740723,
+      "normal_fpr": 0.006041379040233431,
+      "pro": {
+        "small": null,
+        "medium": null,
+        "large": null,
+        "non_small": null
+      },
+      "gt_outside_valid": 0
+    },
+    "L640": {
+      "path": "tire/test/good/xyz/000.tiff",
+      "label": 0,
+      "image_score": 1.1279903650283813,
+      "normal_fpr": 0.0078063037922627265,
+      "pro": {
+        "small": null,
+        "medium": null,
+        "large": null,
+        "non_small": null
+      },
+      "gt_outside_valid": 0
+    }
+  },
+  {
+    "category": "tire",
+    "path": "tire/test/combined/xyz/000.tiff",
+    "reason": "first_anomaly_manifest_order",
+    "seed": 42,
+    "display": "score/normal-validation threshold, clipped at 2; GT outline white",
+    "G640": {
+      "path": "tire/test/combined/xyz/000.tiff",
+      "label": 1,
+      "image_score": 1.22767174243927,
+      "normal_fpr": null,
+      "pro": {
+        "small": null,
+        "medium": 0.5871245612624924,
+        "large": null,
+        "non_small": 0.5871245612624924
+      },
+      "gt_outside_valid": 33
+    },
+    "L640": {
+      "path": "tire/test/combined/xyz/000.tiff",
+      "label": 1,
+      "image_score": 1.1890695095062256,
+      "normal_fpr": null,
+      "pro": {
+        "small": null,
+        "medium": 0.5471559092248748,
+        "large": null,
+        "non_small": 0.5471559092248748
+      },
+      "gt_outside_valid": 33
+    }
+  },
+  {
+    "category": "tire",
+    "path": "tire/test/contamination/xyz/013.tiff",
+    "reason": "lowest_LRSA_L640_seed42_fixed_threshold_region_recall; descriptive failure selection",
+    "seed": 42,
+    "display": "score/normal-validation threshold, clipped at 2; GT outline white",
+    "G640": {
+      "path": "tire/test/contamination/xyz/013.tiff",
+      "label": 1,
+      "image_score": 1.2077980041503906,
+      "normal_fpr": null,
+      "pro": {
+        "small": null,
+        "medium": 0.06416464891041163,
+        "large": null,
+        "non_small": 0.06416464891041163
+      },
+      "gt_outside_valid": 7
+    },
+    "L640": {
+      "path": "tire/test/contamination/xyz/013.tiff",
+      "label": 1,
+      "image_score": 1.176588535308838,
+      "normal_fpr": null,
+      "pro": {
+        "small": null,
+        "medium": 0.0,
+        "large": null,
+        "non_small": 0.0
+      },
+      "gt_outside_valid": 7
+    }
+  }
+]

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="620" height="255" preserveAspectRatio="xMinYMin meet" viewBox="0 0 620 255" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="620" height="255"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-255)" style="clip-path: url(#clip)">
+		<g transform="">
+			<text x="25" y="232" style="font-family: Helvetica; font-size: 15px;fill: rgb(27%,31%,36%); stroke:none;" transform="translate(0,464) scale(1,-1)">(a) G640: resize the entire geometric representation</text>
+			<rect x="30" y="176" width="260" height="26" style="stroke: rgb(27%,31%,36%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(27%,31%,36%); fill-rule: evenodd; fill-opacity: 0.1;"/>
+			<text x="110" y="211" style="font-family: Helvetica; font-size: 14px;fill: rgb(27%,31%,36%); stroke:none;" transform="translate(0,422) scale(1,-1)">1000 native pixels</text>
+			<path d="M 305,189 L 418,189 Z" style="stroke: rgb(27%,31%,36%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<polygon points="418 189, 411 193, 411 185" style="stroke: rgb(27%,31%,36%); stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,31%,36%); fill-rule: evenodd;"/>
+			<text x="319" y="205" style="font-family: Helvetica; font-size: 13.5px;fill: rgb(27%,31%,36%); stroke:none;" transform="translate(0,410) scale(1,-1)">resample</text>
+			<rect x="435" y="176" width="166.39999999999998" height="26" style="stroke: rgb(8%,44%,64%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(8%,44%,64%); fill-rule: evenodd; fill-opacity: 0.1;"/>
+			<text x="474" y="211" style="font-family: Helvetica; font-size: 14px;fill: rgb(27%,31%,36%); stroke:none;" transform="translate(0,422) scale(1,-1)">640 pixels</text>
+			<text x="25" y="136" style="font-family: Helvetica; font-size: 15px;fill: rgb(27%,31%,36%); stroke:none;" transform="translate(0,272) scale(1,-1)">(b) L640: retain native spacing within each tile</text>
+			<rect x="30" y="66" width="260" height="26" style="stroke: rgb(27%,31%,36%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(27%,31%,36%); fill-rule: evenodd; fill-opacity: 0.1;"/>
+			<rect x="30" y="96" width="166.4" height="20" style="stroke: rgb(8%,44%,64%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(8%,44%,64%); fill-rule: evenodd; fill-opacity: 0.1;"/>
+			<text x="44" y="101" style="font-family: Helvetica; font-size: 13.5px;fill: rgb(27%,31%,36%); stroke:none;" transform="translate(0,202) scale(1,-1)">tile 1: [0, 640)</text>
+			<rect x="123.6" y="38" width="166.4" height="20" style="stroke: rgb(80%,46%,13%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(80%,46%,13%); fill-rule: evenodd; fill-opacity: 0.1;"/>
+			<text x="135" y="43" style="font-family: Helvetica; font-size: 13.5px;fill: rgb(27%,31%,36%); stroke:none;" transform="translate(0,86) scale(1,-1)">tile 2: [360, 1000)</text>
+			<path d="M 30,63 L 30,68 Z" style="stroke: rgb(27%,31%,36%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="25" y="17" style="font-family: Helvetica; font-size: 13.5px;fill: rgb(27%,31%,36%); stroke:none;" transform="translate(0,34) scale(1,-1)">0</text>
+			<path d="M 123.6,63 L 123.6,68 Z" style="stroke: rgb(27%,31%,36%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="118.6" y="17" style="font-family: Helvetica; font-size: 13.5px;fill: rgb(27%,31%,36%); stroke:none;" transform="translate(0,34) scale(1,-1)">360</text>
+			<path d="M 196.4,63 L 196.4,68 Z" style="stroke: rgb(27%,31%,36%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="191.4" y="17" style="font-family: Helvetica; font-size: 13.5px;fill: rgb(27%,31%,36%); stroke:none;" transform="translate(0,34) scale(1,-1)">640</text>
+			<path d="M 290,63 L 290,68 Z" style="stroke: rgb(27%,31%,36%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="285" y="17" style="font-family: Helvetica; font-size: 13.5px;fill: rgb(27%,31%,36%); stroke:none;" transform="translate(0,34) scale(1,-1)">1000</text>
+			<path d="M 308,79 L 411,79 Z" style="stroke: rgb(27%,31%,36%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<polygon points="411 79, 404 83, 404 75" style="stroke: rgb(27%,31%,36%); stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,31%,36%); fill-rule: evenodd;"/>
+			<text x="426" y="99" style="font-family: Helvetica; font-size: 13.5px;fill: rgb(27%,31%,36%); stroke:none;" transform="translate(0,198) scale(1,-1)">Two 640-pixel windows</text>
+			<text x="426" y="78" style="font-family: Helvetica; font-size: 13.5px;fill: rgb(27%,31%,36%); stroke:none;" transform="translate(0,156) scale(1,-1)">280-pixel overlap</text>
+			<text x="426" y="57" style="font-family: Helvetica; font-size: 13.5px;fill: rgb(27%,31%,36%); stroke:none;" transform="translate(0,114) scale(1,-1)">Reconstruct in native coordinates</text>
+		</g>
+	</g>
+</svg>

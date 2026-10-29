@@ -1,0 +1,98 @@
+{
+  "protocol": "LRSA-L640-BACKBONE-v1",
+  "categories": [
+    "bagel",
+    "cable_gland",
+    "carrot",
+    "cookie",
+    "dowel",
+    "foam",
+    "peach",
+    "potato",
+    "rope",
+    "tire"
+  ],
+  "development_categories": [
+    "cable_gland",
+    "carrot",
+    "foam"
+  ],
+  "systems": [
+    "lrsa_q16",
+    "global_sdpa",
+    "swin_t"
+  ],
+  "views": [
+    "G640",
+    "L640"
+  ],
+  "seeds": [
+    42,
+    7,
+    123
+  ],
+  "settings": {
+    "encoding": "HGC",
+    "stages": "S123",
+    "patch": 640,
+    "stride": 640,
+    "capacity": 20000,
+    "chunk": 256,
+    "precision": "FP32",
+    "tf32": false,
+    "batch": 1,
+    "pixel_fpr": 0.01,
+    "image_fpr": 0.05,
+    "small_fraction": 0.001,
+    "medium_fraction": 0.01,
+    "bootstrap_repeats": 10000,
+    "bootstrap_seed": 20260929,
+    "training": "Frozen weights; seeds only sample the memory bank",
+    "primary_metric": "pixel_ap",
+    "primary_contrasts": [
+      "lrsa_q16:L640-G640",
+      "L640:lrsa_q16-global_sdpa",
+      "L640:lrsa_q16-swin_t"
+    ],
+    "multiplicity": "Full reporting; no unadjusted significance claims; simultaneous primary intervals use Bonferroni 98.3333%",
+    "practical_ap_margin_pp": 1.0,
+    "statistical_noninferiority_margin": null
+  },
+  "weights": {
+    "lrformer_tiny": {
+      "sha256": "8649f8c69c44cf0df92fef8fd1987fdf86c0e3972bac62eb03bcb50ea547a395",
+      "source": "https://github.com/yuhuan-wu/LRFormer",
+      "pretraining": "Official ImageNet pretrained LRFormer-T",
+      "filename": "lrformer_tiny.pth",
+      "download": "https://huggingface.co/yuhuan-wu/LRFormer-Models/resolve/main/lrformer_tiny.pth"
+    },
+    "swin_t": {
+      "sha256": "704ceda373461b0a224fcdddd75cd2a5e9f8064512ed47adbddef7f343fd147b",
+      "source": "https://github.com/pytorch/vision/blob/v0.23.0/torchvision/models/swin_transformer.py",
+      "pretraining": "Torchvision Swin_T_Weights.IMAGENET1K_V1",
+      "filename": "swin_t-704ceda3.pth",
+      "download": "https://download.pytorch.org/models/swin_t-704ceda3.pth"
+    }
+  },
+  "timing": {
+    "blocks": 6,
+    "seed": 42,
+    "warmup": 10,
+    "boundary": "All original-image online processing; I/O separately; no GT/metrics",
+    "order": "Six cyclic permutations; every configuration occupies every order position once",
+    "bootstrap_repeats": 10000
+  },
+  "original_environment": {
+    "python": "3.9.19 (main, May  6 2024, 20:12:36) [MSC v.1916 64 bit (AMD64)]",
+    "packages": {
+      "torch": "2.8.0+cu128",
+      "torchvision": "0.23.0+cu128",
+      "numpy": "2.0.2",
+      "scipy": "1.13.1",
+      "scikit-learn": "1.6.1",
+      "Pillow": "11.3.0"
+    }
+  },
+  "original_gpu": "NVIDIA GeForce RTX 5070 Ti",
+  "release_kind": "Portable entry points and preserved numerical components; released results were produced by the original frozen execution system."
+}

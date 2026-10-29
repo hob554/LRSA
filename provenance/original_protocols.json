@@ -1,0 +1,1089 @@
+{
+  "protocols": [
+    {
+      "path": "runs/lrformer_highres_p5/l640_backbone_v1/PROTOCOL.json",
+      "sha256": "69cfe0d504fee934279cbcf0df900a225026708a5b281cdf7489fb17a871102f"
+    },
+    {
+      "path": "runs/lrformer_highres_p5/tiled_full_v1/PROTOCOL.json",
+      "sha256": "9b754c3064930fea56fd86afbf9785b1ecd5ace822ae2a7f34fa308c26ead798"
+    }
+  ],
+  "exported_sources": [
+    {
+      "source": "lrformer_ad/data/datasets.py",
+      "target": "lrformer_ad/data/datasets.py",
+      "sha256": "b5d46b8596aacd97e1e3e933e471a6dd2e5a7ddd996e01df6e7c5c515093efcf"
+    },
+    {
+      "source": "lrformer_ad/data/geometry.py",
+      "target": "lrformer_ad/data/geometry.py",
+      "sha256": "143ed50ba393f3071a0f439a596477ee4499437319c1b3a3e65f548d0c8038fd"
+    },
+    {
+      "source": "lrformer_ad/data/preprocess.py",
+      "target": "lrformer_ad/data/preprocess.py",
+      "sha256": "8362a218e29a7083a0798ca139c08d9d89c7dbbafaa14ec0e26ced5834e38df2"
+    },
+    {
+      "source": "lrformer_ad/data/p4_dataset.py",
+      "target": "lrformer_ad/data/p4_dataset.py",
+      "sha256": "4b94a135022124a87f1f833ae26df6db0ddf7be038886b1a0a41cabb33b5cdae"
+    },
+    {
+      "source": "lrformer_ad/models/official_lrformer.py",
+      "target": "lrformer_ad/models/official_lrformer.py",
+      "sha256": "94324431970f29c9e46b9b7de0078f80e0c659cef5917a797798df0c1a97b7d6"
+    },
+    {
+      "source": "lrformer_ad/models/baseline_adapters.py",
+      "target": "lrformer_ad/models/baseline_adapters.py",
+      "sha256": "c1ef7491df50a425646b704ef1c6c964e2c4eb357ec229abac20ad5f3931b83c"
+    },
+    {
+      "source": "lrformer_ad/utils/sdpa_audit.py",
+      "target": "lrformer_ad/utils/sdpa_audit.py",
+      "sha256": "66bf65d711b5ac4ed19eca062f5caacda48b500c98a26f1d780f4a55357fcabe"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/global_local_v2/core.py",
+      "target": "experiment/core.py",
+      "sha256": "814880e42a5a21c51839a594c3f4a00055da2e3676f2c224e2f1c5f2ffdbf9c1"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/direction1_prereg/d1/metrics_v1.py",
+      "target": "experiment/metrics.py",
+      "sha256": "57d65f80f2dcb7ed5b1504a932d980f83d0868e74c14b2494aaa5cf36d5f5baa"
+    },
+    {
+      "source": "reports/mainline_results_20261026/accuracy.csv",
+      "target": "results/accuracy.csv",
+      "sha256": "7d58608559c4da36c9f0f7b83ad164953fd7f872b53796dddc61fbbfff626be9"
+    },
+    {
+      "source": "reports/mainline_results_20261026/boundary_macro.csv",
+      "target": "results/boundary_macro.csv",
+      "sha256": "6b923a0d06b8f7523fe3cbb7497621ae22222c5d8d8dc04edc594051ffa4c4fc"
+    },
+    {
+      "source": "reports/mainline_results_20261026/efficiency.csv",
+      "target": "results/efficiency.csv",
+      "sha256": "ff3befc50bf3d8fb051f5a18b6297cc5de439442eb1bb06baa23b8ac5b79b8c8"
+    },
+    {
+      "source": "reports/mainline_results_20261026/external_bank_metadata.csv",
+      "target": "results/external_bank_metadata.csv",
+      "sha256": "ef91f9ade7ee1f02431ea86cfeba8dd30997d87c957c1a8ee184cb7db483048c"
+    },
+    {
+      "source": "reports/mainline_results_20261026/external_baselines.csv",
+      "target": "results/external_baselines.csv",
+      "sha256": "e499772f035cc0896f985eb56ac9c0251e53b2157711d7790bc845f415ee97b2"
+    },
+    {
+      "source": "reports/mainline_results_20261026/gt_components.csv",
+      "target": "results/gt_components.csv",
+      "sha256": "3f421095db4eb43104fe80bf6bd6dba28e65ac0fd8ded09385574bb8d8a84757"
+    },
+    {
+      "source": "reports/mainline_results_20261026/historical_view_timing.csv",
+      "target": "results/historical_view_timing.csv",
+      "sha256": "40136966fa7cb60f51400b9f0f469c3f5a7aa229fccd3c2896ae1316a337aac4"
+    },
+    {
+      "source": "reports/mainline_results_20261026/lrsa_view_comparison.csv",
+      "target": "results/lrsa_view_comparison.csv",
+      "sha256": "c7083b7cae50be658babc0c7752b062d1316087ed0d709360b4ed6287db5e265"
+    },
+    {
+      "source": "reports/mainline_results_20261026/paired_contrasts.csv",
+      "target": "results/paired_contrasts.csv",
+      "sha256": "a2b282360cbac6121848e5c0daab97c715e2c1c13c7fbedd3e312dfb14ae4d88"
+    },
+    {
+      "source": "reports/mainline_results_20261026/per_category_ap.csv",
+      "target": "results/per_category_ap.csv",
+      "sha256": "906974eb71cee32f55bbf1e791a729183517379b905ebc8b1b03e6fcc0d6a9e8"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/l640_backbone_v1/summaries/all/accuracy_by_unit.csv",
+      "target": "results/detail/accuracy_by_unit.csv",
+      "sha256": "7fda1ce696f217d070964fee561954b7ca0904e2214e6aff49241de8f186df90"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/l640_backbone_v1/summaries/all/timing_by_block.csv",
+      "target": "results/detail/timing_by_block.csv",
+      "sha256": "cd5b67511edf83a54958e2e3ccb2dc5e36f980637b5e300815bab86ce6cdd72b"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/l640_backbone_v1/summaries/all/offline_stage_wall_times.csv",
+      "target": "results/detail/offline_stage_wall_times.csv",
+      "sha256": "29e8a8ff022e668d28e641b0abcf65a890eec07b824c67b6bd83d050c104b277"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/l640_backbone_v1/diagnostics/all/gt_component_counts.csv",
+      "target": "results/detail/gt_component_counts.csv",
+      "sha256": "06382d8f783462968a2a0023414e86d913727dd2e9f8b7ac6637775c7008d99d"
+    },
+    {
+      "source": "paper/01_最新整合稿_20261028_v2/figures/integrated/l640-tiling-detection.png",
+      "target": "assets/l640-tiling-detection.png",
+      "sha256": "9041d46a74b3c61c3c668649c1893de57592c5ec652a368d0437e6b770b664e1"
+    },
+    {
+      "source": "paper/01_最新整合稿_20261028_v2/figures/integrated/lrsa-q16-internal.png",
+      "target": "assets/lrsa-q16-internal.png",
+      "sha256": "5b38facd15dc0e252000d5e763ad5bb4287f1957602d53a4d1807b4bb6bc3c11"
+    },
+    {
+      "source": "paper/01_最新整合稿_20261028_v2/figures/integrated/fig5_1_category_changes.pdf",
+      "target": "assets/fig5_1_category_changes.pdf",
+      "sha256": "d43a4b61c992a5ff9d32050c625464ea55d0c4e2a3844bc2b751340b11597b82"
+    },
+    {
+      "source": "paper/01_最新整合稿_20261028_v2/figures/integrated/fig5_2_accuracy_cost.pdf",
+      "target": "assets/fig5_2_accuracy_cost.pdf",
+      "sha256": "212656e19e07a53b98577ebd95842eec44d8f41e59ff6b3ca320da6f0ebd1153"
+    },
+    {
+      "source": "paper/01_最新整合稿_20261028_v2/figures/integrated/input_views.svg",
+      "target": "assets/input_views.svg",
+      "sha256": "3f7f972dd6b8353a5b7bc3d7fe00ee40affb9f2ee047786918c7b4312822b0a6"
+    },
+    {
+      "source": "paper/01_最新整合稿_20261028_v2/supplementary/fixed_cases.json",
+      "target": "results/detail/fixed_cases.json",
+      "sha256": "76a0bfea0a380a16318c747970662d0d1296b41a878e101449eef180eaffbef7"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/l640_backbone_preparation_20261016/analysis.py",
+      "target": "reference_execution/l640_backbone_preparation_20261016/analysis.py",
+      "sha256": "973ef77a36d11ac345ac8c9fd0db80073701b236fb30df1e1c1d5ffb03509b59"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/l640_backbone_preparation_20261016/engine.py",
+      "target": "reference_execution/l640_backbone_preparation_20261016/engine.py",
+      "sha256": "cc1c80e83bcac2e0b4cdf8c6b3b0e8a615284c77f91302addb59f9ef9eeef597"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/l640_backbone_preparation_20261016/diagnostics.py",
+      "target": "reference_execution/l640_backbone_preparation_20261016/diagnostics.py",
+      "sha256": "7e3c6de2086091036dea55c4600e011d5eaf4ecc1378673490ac712882d7dda1"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/global_local_v2/analysis_utils.py",
+      "target": "reference_execution/global_local_v2/analysis_utils.py",
+      "sha256": "cb4733f22011ad08dfd42f5df06fe8a128a665deb6c6372c736d006c77f46677"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/main_preparation_20260929/baseline_runner.py",
+      "target": "reference_execution/main_preparation_20260929/baseline_runner.py",
+      "sha256": "9589a57bcf2cc9bc98b8a5bf9e55cd5e4bfc7e0c49f48131829fad25846fc746"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/main_preparation_20260929/external_adapter.py",
+      "target": "reference_execution/main_preparation_20260929/external_adapter.py",
+      "sha256": "aa700c14a5bfe3e93b7640387884bb39758f53e7445d5e5eefa0d841686f9218"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/jobs/bagel/G640_20k/42/report/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "8e6437c93e01d20685ad908e9c2da1b9dfd0e381ebb64b3cb4036a02ea0f80aa"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/jobs/bagel/G640_20k/7/report/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "a0cd3bf22f43eb7d556881ddb7748b8d2c9fabadf25a4cb02737ef7fbf17a0dc"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/jobs/bagel/G640_20k/123/report/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "f9e7b75193fa3602ae3720e69b38fd8486b340e9b71fcc2d0b1eb7a86e9ab7ab"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/jobs/bagel/L640_20k/42/report/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "565ed621ff2decb02ded4d5320466c9bf709ae0c3ed9594207bb9f0257bfcf60"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/jobs/bagel/L640_20k/7/report/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "aa9d14c522935f3aafc4ca296bd31bdce5a956f8ac74709955f2ca1e25c893ba"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/jobs/bagel/L640_20k/123/report/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "9bfc54665f8ab73fea8802875446842e48f36788fe1b3a4632b1349bb9020969"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/jobs/bagel/GL640_20k/42/report/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "77952c41bda6dd8cf05436d99d531fe46a0a9ab8b6b977a91b7c23d3ca714872"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/jobs/bagel/GL640_20k/7/report/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "757c4ade7c79f8c83a723557f13157b938d9275d301b25489382dafb2c62fac9"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/jobs/bagel/GL640_20k/123/report/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "766d5f2e6baeafd985391c25971edee9ab8b55efda615672ff27c80c53f8577e"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/jobs/bagel/G1280_20k/42/report/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "7815cb157714c1f9f919a0d0b587a2489fa7f2c63074c7b420fa914829c40ac0"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/jobs/bagel/G1280_20k/7/report/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "c96c2a0856b861fc890dfb736a48de48d1823abc035054f71db168f5aa49e479"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/jobs/bagel/G1280_20k/123/report/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "bedd7cc5a817d4380e429fe273911f6562c37985ebb656a001c47249c33c7dd2"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/jobs/cable_gland/G640_20k/42/report/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "67db76269a2bd112e42f350ef32047fcd38927064cea311192bcefb3a33ddaec"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/jobs/cable_gland/G640_20k/7/report/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "1a23c4b92d0c1f00ee8ed58644d13706f12270a1f872482578b25f59e681e24f"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/jobs/cable_gland/G640_20k/123/report/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "08cab752de27e12a960b167361f379113aafdcad90faf783dc303c572b351429"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/jobs/cable_gland/L640_20k/42/report/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "9d0d2697ecc497164a7619103693bf96e690832f71c45b4bb8382a5fbdab1cd8"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/jobs/cable_gland/L640_20k/7/report/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "9027c3c362bbeee2375a9b2d8fac536f8b649abd612980b735860571b54e5ae2"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/jobs/cable_gland/L640_20k/123/report/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "26dd6653a6f5cda1b75817835326670e6af37d0fb1329c4257a281b9dec94359"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/jobs/cable_gland/GL640_20k/42/report/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "a3e00437085c9b598c5ebc3afa95ed46a84ab809c4de76f1bf0dae6570375906"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/jobs/cable_gland/GL640_20k/7/report/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "8a3068ff47f2c93134022d744e1fc8f88c5616cfc0a23b73e58fdc98763608f9"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/jobs/cable_gland/GL640_20k/123/report/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "c54d2b3776495a4e84e297e77ba0bc589843455e67c2095d4710607071234c94"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/jobs/cable_gland/G1280_20k/42/report/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "65507944b9594ba3c5853c27a2285b09dffd7931db2733789d326f3ae6c6a801"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/jobs/cable_gland/G1280_20k/7/report/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "61efc697e3191635b4a8d860d56dd018ce4977bf234eea897aed25644d9c1aaf"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/jobs/cable_gland/G1280_20k/123/report/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "5cc97f67b3b05f3d4d20c957878de624d5de6d8b02636e5691d0a5afa91f86ff"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/jobs/carrot/G640_20k/42/report/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "4e8f00b9b86ca825846c6b42dd4016b1453b591050eb9fda14c41e4180532931"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/jobs/carrot/G640_20k/7/report/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "d92afe577bbc3105bae2cda0eb67c4dcd422290680835e82b3c8502eda208e3a"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/jobs/carrot/G640_20k/123/report/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "74f7329b5c992a065b2d4fd085323947cdbce138cda789d3afa7ba6883d10483"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/jobs/carrot/L640_20k/42/report/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "4301407781b556a1656b7847550ad107eddda20043f4c96f2d8627d937855b53"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/jobs/carrot/L640_20k/7/report/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "c5d377b84c319ef20997c6b978fb33fdd4750c044d0a1ed83a0590c6e14a254e"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/jobs/carrot/L640_20k/123/report/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "73a723a72d3a66233b57db3739306415404ec84d375342a268367f9e8d226b47"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/jobs/carrot/GL640_20k/42/report/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "0f759e87e759b1da7bdd7fb29dfa24ef94f8287fcce044349c23ab80aed358cc"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/jobs/carrot/GL640_20k/7/report/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "49fcaa73e2092c49a2ebf2363eb3b6ddb1803af312f1e1bd8b7052fe9e546bf3"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/jobs/carrot/GL640_20k/123/report/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "9ceb08972142a22bf1a9086f8a011810d32306aabc455dbea459461db4ec4806"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/jobs/carrot/G1280_20k/42/report/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "0e4a3aa3744c8412ae13a2d8997747638eaf6c71e99f595f2aa73bd5e1d00e36"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/jobs/carrot/G1280_20k/7/report/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "78f42b2dc334046d0b34e69d6071d5126cb6e52d1d7cb36e40df7b4dd0ba03ac"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/jobs/carrot/G1280_20k/123/report/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "a257d68c715e0b632898d165557a1f945ed7048958803d140fbcae4759ab726a"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/jobs/cookie/G640_20k/42/report/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "1009db8ecd0c428ee6a94b7127b454a0187c1676a322fdec3c2b6364c428470c"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/jobs/cookie/G640_20k/7/report/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "7367456b203618d9a1893d786ad60800f1e213a562b18cabc4b5a91dbda34992"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/jobs/cookie/G640_20k/123/report/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "20977d5c34468e12bbe5394e58bf894d825aee56e6cb4d7c932464d8482a7c39"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/jobs/cookie/L640_20k/42/report/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "ccaa03413b27e56efb5efef69ce9db43dba4faf557b21d592e2412640c9812d2"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/jobs/cookie/L640_20k/7/report/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "cabe4d949381a56ef835fe22c8aec991d9ea5ae5ef95fa7d219c3f674c4c6fd8"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/jobs/cookie/L640_20k/123/report/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "2c8dc42a5eebd11b747dd9e9ca4f3e51bbd14c8e321429016fd648da03b75a62"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/jobs/cookie/GL640_20k/42/report/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "ebeafcd9d31e3c8a5e4a82228e71e25faa0fb58d5d96b6722ebf95ae6d785a5a"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/jobs/cookie/GL640_20k/7/report/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "d6ca23da0d5a4889b6ae3ab40f4b746311cd0f3da95c984bc1fcad2d31d4a994"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/jobs/cookie/GL640_20k/123/report/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "9e8adaea112a663e32720af55afde3bab4e3990d5d30f84964a8801de82778f2"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/jobs/cookie/G1280_20k/42/report/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "93c1de1c5dc8e4e016b940fdda4a45815707bfeb68559c9e9e593e9cee0f4c0f"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/jobs/cookie/G1280_20k/7/report/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "f2ec4869dc4a66d397d1021f9137bddfeb6f69f4360d8ffc4bdf75a3c06a908e"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/jobs/cookie/G1280_20k/123/report/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "f3b854f03a23a87a1c6a5740fefdef634ec7b7bc27d52d646fbf6a7a1d4365d3"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/jobs/dowel/G640_20k/42/report/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "fc3e417494c1f9ece8c87a4c95a97f7ba0c9a93793bcfcba5b1c0b4ed168464e"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/jobs/dowel/G640_20k/7/report/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "8e121c8fd605165b5cf2321ead853d7d05f5c92000ee3c75a2c703e161eed7dc"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/jobs/dowel/G640_20k/123/report/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "c778c5fe7b508ea3deec37e9a7725e7096bd371404f61af5f49a718584036a33"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/jobs/dowel/L640_20k/42/report/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "a34684db4f9d26f93080ecd4d069d1848a26b9d316c55c3a4e24c247e175340f"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/jobs/dowel/L640_20k/7/report/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "2479a9b5993680956e797d16882668aa2fa2fd51d7529a06d194c9fe81cbcc65"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/jobs/dowel/L640_20k/123/report/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "666e4bce6fb6c0cbe8e3c284e7cd4c6a28acdcc75ee593dec588970b49663122"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/jobs/dowel/GL640_20k/42/report/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "10bf77ac1db7789664b553af25e6dab9c157f4b02d1c37a60e2bce7fa9ab2063"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/jobs/dowel/GL640_20k/7/report/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "deb44071571450b3b2419b4103f6fa56ca7ccafd13cb40ef321f198d0e417c80"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/jobs/dowel/GL640_20k/123/report/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "fe169ce9ceea8a9cfd14b026a835d8740076a806743032e6e495290383ced6a2"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/jobs/dowel/G1280_20k/42/report/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "b11442f02f9261dbb477bd7ed09cc5e11f6532dccf0b4e5b95878b7143f2c2c0"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/jobs/dowel/G1280_20k/7/report/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "a25d6332fe377e7f1a0405400a308a575c28d50bab7b125de5c0ff8c746126ce"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/jobs/dowel/G1280_20k/123/report/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "6ef5c9f1c32a391ba62e7db9fce1482350770bc58f8438e3c34dd4170f30bee3"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/jobs/foam/G640_20k/42/report/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "d18c03dcbc9f245659c3398999ebc13f7372a953dd3738e50792a22c72e3b330"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/jobs/foam/G640_20k/7/report/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "6f02e09788f8550cf1428d4209826e79febbf0e6497acd110cfafd81dee33f0f"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/jobs/foam/G640_20k/123/report/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "7cd54f58f2531581cd1b889f85e72b0a80542a26442b723c7d0ebce6abda73cf"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/jobs/foam/L640_20k/42/report/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "70917193c9a03fe2809d2a4f8b8e332f85f82ecbf276de219ac6de18842bd760"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/jobs/foam/L640_20k/7/report/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "5542f9aa98a58909657b647d9accc36d98f30c83fde243453ff5e31c642c085b"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/jobs/foam/L640_20k/123/report/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "9cafdef3fe73f1f75976e16fb726d65d81566ef7dd2089ed5e97ce583f953cb4"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/jobs/foam/GL640_20k/42/report/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "fdf405d8fd3bec4cb77bd5847882b0ad6c1e9a52f8873747bf9181cf7e492e57"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/jobs/foam/GL640_20k/7/report/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "ca78f27693f8d77f121e764ad56dcf8dc0b5d282a70e9f6325178aa31859075d"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/jobs/foam/GL640_20k/123/report/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "593dd455ffe89039988be0843ad01c8e58b936f680fc42714149bebe94d0e4c9"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/jobs/foam/G1280_20k/42/report/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "4d698f1462f442f724286c98e79f69ea67a50b3ce9bb453b233497c890c559bf"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/jobs/foam/G1280_20k/7/report/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "539305db9825c9ce2274aed89cb4add2ecccae0b2c09c28a1f479780917846e0"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/jobs/foam/G1280_20k/123/report/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "e37a7db2dbdd65e3e64e78f588b7fb3cb1913c6fe42112860a7ef56ba68ae4e0"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/jobs/peach/G640_20k/42/report/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "4bc610a076f86276d355d5fc549c91dc09cdb4648039a3ebe09ebdf590df47a2"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/jobs/peach/G640_20k/7/report/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "173b5a2b2ad544b00681797042ad793add0c33a9689194f299967e79bda4566c"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/jobs/peach/G640_20k/123/report/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "491d5e87b4fe0e8ad4c5733aeff635f52bc00347545e5d1c0085c850ae6ff444"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/jobs/peach/L640_20k/42/report/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "c92ade165a628b65c76590551892a95ba59694725e087bee4bf412ec995ce670"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/jobs/peach/L640_20k/7/report/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "4324f3cc6f8848d3978fedd7522d610ca2bbbd84c38ff4fa5ef472a28ca90382"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/jobs/peach/L640_20k/123/report/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "7f527c067d3cbde67f1041c439b629d1694cea32bbb6af8c4b07ff965fa27eeb"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/jobs/peach/GL640_20k/42/report/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "eb68805914d6d5f71d3bff39f7d6123f8ca24925d79c2f1201832874ffd9f3cc"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/jobs/peach/GL640_20k/7/report/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "37a0272c6403e3a3751b19ead435bdb4c85b9b12fe3d24e2358e4ab352185eba"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/jobs/peach/GL640_20k/123/report/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "d86cdc20a5a580c5cc1d4acac2b65336dd2cc0ff5435a73baa40eee0cbd5e1c2"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/jobs/peach/G1280_20k/42/report/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "4ee196109be0fbeda2eb9423f28d2cf8ed3b877f20665860ddaec45937ef81f3"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/jobs/peach/G1280_20k/7/report/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "bd89014814a014a33e1c81310cb1e382098695a4d902f1a3fd4309339787914c"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/jobs/peach/G1280_20k/123/report/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "510eb73f6aef4a7dbe1755ec60b0f1810fc2b01b5fb78fc614053eab40e09ef6"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/jobs/potato/G640_20k/42/report/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "f12c086eb04bef6dc8a76808610b568097cd732accde594eb3558c3aa54f012f"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/jobs/potato/G640_20k/7/report/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "17583fa0f295d964bf3802c2cbe54ebae96aa627e45f5db6b70b3803c14def85"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/jobs/potato/G640_20k/123/report/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "4b677b69c46838816737ae81b0f8d804abfffe78b03666fc831d865b6e4d6902"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/jobs/potato/L640_20k/42/report/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "c1c150edaa75ec6cb5a687cda378a11fe0e645fb64f1a851d960b900b7144fa3"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/jobs/potato/L640_20k/7/report/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "86e18ed75992577993c34cdd8b2aac13aed35192b7a1228497e048709d813297"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/jobs/potato/L640_20k/123/report/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "56cbd26cca8eed3a6b7fc5da2ca8935c3d0853eb7389972771bd4f5823ba2318"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/jobs/potato/GL640_20k/42/report/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "6bb6b7001a450e3904840ba3d0b0915625563560d8cf4c2f01b30ca0d03ba576"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/jobs/potato/GL640_20k/7/report/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "692ba3544309ece3c60fcd5289d9c4fbd33f1607ff45b3a7b89978b7a139c521"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/jobs/potato/GL640_20k/123/report/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "3b73949950a817785cc3aa530bcda3266751d31177a9b124523f83ca4b29ce14"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/jobs/potato/G1280_20k/42/report/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "f8a1bea9698708f88b3380aef0ea2f5800a5e1cc5376512f8c4235e06666ea7d"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/jobs/potato/G1280_20k/7/report/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "43e2969ab330ad0ea2b5dd63b10c8a7f613bf51314c41f27f2028d4aaa073bc9"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/jobs/potato/G1280_20k/123/report/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "0b34e21186436ad4e44de3ce13a1634be223bfc8890914e5bf90e20bbab24f62"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/jobs/rope/G640_20k/42/report/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "c5ffcae6ffec438bc3e2591b1c407d6094317ed53352a3bbe321ba33d579b53f"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/jobs/rope/G640_20k/7/report/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "398f541b0975dc9e2fe0990fabea081ce122f5a8c816aebb8f5f6612a2806330"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/jobs/rope/G640_20k/123/report/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "860896eda4e7a0216b08e6632e9a1bbc19678a2dfaff48726ab9c16289535879"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/jobs/rope/L640_20k/42/report/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "1ea05f5db60a3aa2e2550c2b63a40acadd21d158fb156eccf174e61414488be5"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/jobs/rope/L640_20k/7/report/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "7410e5e3bac2b3be861a8f48108738037954bfbca8c6375083fbec9a61c89dd1"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/jobs/rope/L640_20k/123/report/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "c36d75c844cbacf68a60bad647261f3b0e8b073b0403a44d05de91f738475cc4"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/jobs/rope/GL640_20k/42/report/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "5fef8eb552fc322ab4fb4d63ecdb2ec2eb1fe014866d24d68930bf8a385e8575"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/jobs/rope/GL640_20k/7/report/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "6fb73a5b3e2abb0952b62e6f1c41ed588e035763431764d9630357a407ad4099"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/jobs/rope/GL640_20k/123/report/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "62126c4cb2ac90e2fecc78e81d78428b7a4dd8f18d12a3d5c16f81346605efcb"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/jobs/rope/G1280_20k/42/report/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "39deb67e419810558b8f91330089df9a5444c72593622a3466d6449017f944b8"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/jobs/rope/G1280_20k/7/report/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "38d13c93f9b4af8c59295c69e3b76658b0e78cd262233d1de5afb7b9144078b9"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/jobs/rope/G1280_20k/123/report/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "5f4a66051d73371981b7333bcf7c2411e80dc0ada5ba399d6cd3978941674570"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/jobs/tire/G640_20k/42/report/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "2bdb6964183072bcb08927615f656b0aa234b521f77c7934e29bb7a277d6d28e"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/jobs/tire/G640_20k/7/report/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "7d57ad7f8a4e3104f7571626bb4750e8986885af3089e5c54fd2f566373b13cf"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/jobs/tire/G640_20k/123/report/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "13f69abebd1ab6eefb0a443ed6242dcc789d8fde93a3734bce01803acdd26837"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/jobs/tire/L640_20k/42/report/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "b4f2d9286855d4d236355a1ff6a70ee6a686a923869d2c17405c9227b6eceb20"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/jobs/tire/L640_20k/7/report/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "de01e9af111b6df30b62d3d651aa0c4f354cf54f545360837e9e54a47459ddfe"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/jobs/tire/L640_20k/123/report/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "1275eda0108d1aa6032a61d3a3fe90f929d1f551842066292bc55c717163eefd"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/jobs/tire/GL640_20k/42/report/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "7a5353b16cc2a6def324ab9a30c152cc451c801e9df5cb62698ba34b43b6dc5c"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/jobs/tire/GL640_20k/7/report/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "0ffe6e0def0bcf5875fe2d6efe43534439a3e96de9693ae224f1fc50a900f596"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/jobs/tire/GL640_20k/123/report/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "87819abd018a8d0f71e4b47c3de482d220320cd65a3dad29c8b1ad849656a8c9"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/jobs/tire/G1280_20k/42/report/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "5b031d804240f276ba767c8493a0b769261e923ebbdf2ca4b1e00b7ace179859"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/jobs/tire/G1280_20k/7/report/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "750017e48575ba03aa57b67a71cf559bb77551508eec1b8d8af22cf4521223e8"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/jobs/tire/G1280_20k/123/report/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "d298e7c87829a0e522904b024fd6968ad7b511efd45e4013a66e801ed9d863dd"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/baselines/FPFH/bagel/42/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "f0546b1df21f3d7204a0cac4ed8c233c66db0f95e1447245e7079e5c6970b185"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/baselines/FPFH/bagel/7/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "f0546b1df21f3d7204a0cac4ed8c233c66db0f95e1447245e7079e5c6970b185"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/baselines/FPFH/bagel/123/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "f0546b1df21f3d7204a0cac4ed8c233c66db0f95e1447245e7079e5c6970b185"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/baselines/Depth_iNet/bagel/42/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "20ab2e70657397038c661cdc28df53333bedc2cc401ff1c7023f36759236aeb6"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/baselines/Depth_iNet/bagel/7/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "4a708e81148af1ad9703252feaff6c63c0f3db87678c35b1392d1a25da3bba2a"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/baselines/Depth_iNet/bagel/123/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "03fc6b66ed321a15f201584e15350841abdebfbb93947a94bdfe40e390635496"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/baselines/FPFH/cable_gland/42/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "a918c3adc5538c01c8ba3136c83a0ae005b22faf182eae8c830c6d49563a668a"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/baselines/FPFH/cable_gland/7/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "a918c3adc5538c01c8ba3136c83a0ae005b22faf182eae8c830c6d49563a668a"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/baselines/FPFH/cable_gland/123/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "a918c3adc5538c01c8ba3136c83a0ae005b22faf182eae8c830c6d49563a668a"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/baselines/Depth_iNet/cable_gland/42/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "08aca985443a8f416595d5803e52d831b06bd70cd22f7544e6fe21e4ee12af3c"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/baselines/Depth_iNet/cable_gland/7/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "3671976430df3cf91262042f17173a99b1915bd13e70176d67badd69f64e2334"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/baselines/Depth_iNet/cable_gland/123/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "17fff667ddeb57f2ea0ce65dad7edc61f3fa91658193dfea2159b0378ad3c54b"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/baselines/FPFH/carrot/42/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "5ed0088d730d8aa91ddec4f2b783f62898738dc53caf70ff87d4bd4fb643feb6"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/baselines/FPFH/carrot/7/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "5ed0088d730d8aa91ddec4f2b783f62898738dc53caf70ff87d4bd4fb643feb6"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/baselines/FPFH/carrot/123/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "5ed0088d730d8aa91ddec4f2b783f62898738dc53caf70ff87d4bd4fb643feb6"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/baselines/Depth_iNet/carrot/42/attempt-0005/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "4ce403ea11d7604fd358ab1d479de1071bb5f466e2ac15397c04e971ea145555"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/baselines/Depth_iNet/carrot/7/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "667892a4cc38c375079c51f8cd0ebbc8bddecb690f4d999e153a540a925aa8db"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/baselines/Depth_iNet/carrot/123/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "fb33eb44ffb6f52074e28036af5270acf26e8b12908dc8b26c9217a9aa69b0c2"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/baselines/FPFH/cookie/42/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "baf29d6ed4a397d866e96c69da3d27a6e70c7f680c1caa0ff5983156bcbf643b"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/baselines/FPFH/cookie/7/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "baf29d6ed4a397d866e96c69da3d27a6e70c7f680c1caa0ff5983156bcbf643b"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/baselines/FPFH/cookie/123/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "baf29d6ed4a397d866e96c69da3d27a6e70c7f680c1caa0ff5983156bcbf643b"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/baselines/Depth_iNet/cookie/42/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "61ea22035745cddb2dc3e5d61c22615a116e2086754e834d6e02c3436b226d7f"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/baselines/Depth_iNet/cookie/7/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "6dc92d6ef4ab143ef25f74f619dabd1f3ae152cd2d1c74bca543620ab6f97bcb"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/baselines/Depth_iNet/cookie/123/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "dd349885f461f5b44a3e9096f48a8be050891e06acd57a603ce3a9c4c59940d5"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/baselines/FPFH/dowel/42/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "86e3f7c4e39369d9bbd48a59135685ae38fd49711d22b2c7f753a7c1c4cfbd69"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/baselines/FPFH/dowel/7/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "86e3f7c4e39369d9bbd48a59135685ae38fd49711d22b2c7f753a7c1c4cfbd69"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/baselines/FPFH/dowel/123/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "86e3f7c4e39369d9bbd48a59135685ae38fd49711d22b2c7f753a7c1c4cfbd69"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/baselines/Depth_iNet/dowel/42/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "45f2ae06d0d4c5f3c1caa8c6959aba529f7f43311519276a53c710918f52e6ea"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/baselines/Depth_iNet/dowel/7/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "608b77551dd04a281011c3b2c40c07ec7a945f0c90b7372bbd3d9f484512b9ff"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/baselines/Depth_iNet/dowel/123/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "1578fadf96881dae2a195dbb63a187fbc6fabff3e7ccd31844b9b01223511a25"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/baselines/FPFH/foam/42/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "8a7eacb6232ac270c4ccbf24203c3d4debaff6a278a394d3998886f0f05b6fa3"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/baselines/FPFH/foam/7/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "8a7eacb6232ac270c4ccbf24203c3d4debaff6a278a394d3998886f0f05b6fa3"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/baselines/FPFH/foam/123/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "8a7eacb6232ac270c4ccbf24203c3d4debaff6a278a394d3998886f0f05b6fa3"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/baselines/Depth_iNet/foam/42/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "e56f533e60e4dd7bef46af9761396e0380e7f5ea6fb595c10ce30ebfbda0f53e"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/baselines/Depth_iNet/foam/7/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "6077dbb3a11d42ee158e71d78508958adb4c647138d84051ea2f69b854b1c279"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/baselines/Depth_iNet/foam/123/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "60bee31b1be7524d91014e37b547f714e4a1b5b66c525a177bd50f2c55b7b8e4"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/baselines/FPFH/peach/42/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "8e16f75c2f9ba434e6756cbf608b9aa20349195551fd1f33dca2239eb846aa4f"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/baselines/FPFH/peach/7/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "8e16f75c2f9ba434e6756cbf608b9aa20349195551fd1f33dca2239eb846aa4f"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/baselines/FPFH/peach/123/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "8e16f75c2f9ba434e6756cbf608b9aa20349195551fd1f33dca2239eb846aa4f"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/baselines/Depth_iNet/peach/42/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "de9e2f30fe7193c134a9ec5882fe941a1224a3fac4a4ae5114da2d9d97ea7c51"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/baselines/Depth_iNet/peach/7/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "f7bb6108e3899206bde5d8f1d45d421af5cdaca281391309c4e94f40e9698734"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/baselines/Depth_iNet/peach/123/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "19566bfa7ecc411026c070c336ebdaa85a907663c25b9442e54d843f15900666"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/baselines/FPFH/potato/42/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "7e3eb35d358bab49703b336128182687bea382e59e5ad4b42aa1f4f6df6612b5"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/baselines/FPFH/potato/7/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "7e3eb35d358bab49703b336128182687bea382e59e5ad4b42aa1f4f6df6612b5"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/baselines/FPFH/potato/123/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "7e3eb35d358bab49703b336128182687bea382e59e5ad4b42aa1f4f6df6612b5"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/baselines/Depth_iNet/potato/42/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "ee53d2efbe9620d74cbe2591d42929fdc8767402925c5af24e9a45245d883747"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/baselines/Depth_iNet/potato/7/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "6e2214368b9cfe7d481331e64ee43a2bc962c9a5b4beeff0397770dab15a712f"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/baselines/Depth_iNet/potato/123/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "43e358cb5db5ab1b816a72d2b4958dfe5a989832f765da41d3d1cd0f4ca0d0b1"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/baselines/FPFH/rope/42/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "71cfb3942b6bca481dfc30685d32f59acbc3f9e6ceace2d3d8e8ce569bf521dd"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/baselines/FPFH/rope/7/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "71cfb3942b6bca481dfc30685d32f59acbc3f9e6ceace2d3d8e8ce569bf521dd"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/baselines/FPFH/rope/123/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "71cfb3942b6bca481dfc30685d32f59acbc3f9e6ceace2d3d8e8ce569bf521dd"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/baselines/Depth_iNet/rope/42/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "5a408992d43a7fe80b174b25a47a8df7e99e4b6e47f542dcbcc259eeb281de27"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/baselines/Depth_iNet/rope/7/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "5d8ec21b237e97c0a13a7e8c2fca58f2b5dc9c2c067573918016d683c7bd9753"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/baselines/Depth_iNet/rope/123/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "3a002c0c368d9255d26993e64b6f1232db3b4a16075e1b5b7c1b1fc54111755a"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/baselines/FPFH/tire/42/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "2c4b912352a887a39df838274803e295a006ed3f90ef8ba04a1f48306ab4a093"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/baselines/FPFH/tire/7/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "2c4b912352a887a39df838274803e295a006ed3f90ef8ba04a1f48306ab4a093"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/baselines/FPFH/tire/123/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "2c4b912352a887a39df838274803e295a006ed3f90ef8ba04a1f48306ab4a093"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/baselines/Depth_iNet/tire/42/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "4ac219b5fa4e56531ca126d50532e639bf70c9bbbcce0bc02298a9da69c7416e"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/baselines/Depth_iNet/tire/7/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "9f31522f86a426ffe9dbb4d7a40cdb7b59320084a6e4e9ce741457ca39aa7724"
+    },
+    {
+      "source": "runs/lrformer_highres_p5/tiled_full_v1/baselines/Depth_iNet/tire/123/attempt-0001/metrics.json",
+      "exported_metrics_to_csv": true,
+      "sha256": "cdb59d1dfaec5cfb46f56dce59a1676ce47c9cef68bfd870ccf98f68a69c372e"
+    }
+  ]
+}

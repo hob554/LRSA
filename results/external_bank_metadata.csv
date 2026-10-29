@@ -1,0 +1,3 @@
+﻿method,capacity_min,capacity_max,dimensions,bank_mb_min,bank_mb_max
+FPFH,16464,28302,33,2.173248,3.735864
+Depth_iNet,16464,28302,1536,101.154816,173.887488

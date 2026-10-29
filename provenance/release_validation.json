@@ -1,0 +1,34 @@
+{
+  "status": "PASS_CPU_PACKAGING",
+  "date": "2026-10-29",
+  "tests": 21,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "tests_cover": [
+    "offline strict LRFormer/Swin checkpoints and frozen CPU feature shapes",
+    "same-weight global SDPA CPU feature contract",
+    "native coverage, padding and unique overlap ownership",
+    "shared random bank indices across descriptor dimensions",
+    "weighted calibration with tied scores",
+    "exact metrics against sklearn and raw GT retained outside valid geometry",
+    "manifest split membership and path/hash enforcement",
+    "180-unit main, 120-unit four-view and 60-unit external macro consistency",
+    "360-row matched timing matrix completeness",
+    "CLI help from unrelated working directory without data or weights"
+  ],
+  "numerical_source_files_copied_unchanged": true,
+  "original_protocol_and_result_sources_unchanged": true,
+  "paper_source_and_pdf_unchanged": true,
+  "released_tables_source": "Original completed frozen runs; no regenerated experimental values",
+  "gpu_experiments_run": false,
+  "full_portable_pipeline_gpu_rerun": false,
+  "bootstrap_reexecuted": false,
+  "privacy_check": {
+    "common_credential_patterns_found": 0,
+    "absolute_local_paths_found": 0
+  },
+  "broken_markdown_links": 0,
+  "git_ignore_check": "PASS: numerical source subpackage included; root data/weights/outputs excluded",
+  "dependencies_note": "psutil installed only in a temporary validation dependency directory; original project environment unchanged"
+}
