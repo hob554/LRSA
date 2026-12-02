@@ -1,5 +1,16 @@
-# Project license status
+# Licensing
 
-The author has not yet selected a license for original project code, results and diagrams. This package does not assign an author identity or grant a new blanket license on their behalf. Before presenting this as an open-source release, the author should choose the license for their own materials.
+Original source code and project-authored configuration files in this
+repository are licensed under the Apache License, Version 2.0.
+See [LICENSE](LICENSE) for the full license text.
 
-Third-party material retains its existing terms. In particular, the LRFormer-derived model remains subject to Apache-2.0; the corresponding license is distributed under LICENSES/. See THIRD_PARTY_NOTICES.md for the component mapping and separately obtained data/weights.
+Copyright in original contributions remains with their respective
+copyright holders. Existing copyright notices are retained.
+
+Third-party code and adaptations retain their original copyright
+notices and applicable license terms. See
+[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) and
+[LICENSES/LRFormer-Apache-2.0.txt](LICENSES/LRFormer-Apache-2.0.txt).
+
+This software license does not grant rights to separately obtained
+datasets, pretrained weights, manuscript text, figures, or result tables.
