@@ -64,8 +64,8 @@
     "bytes": 9046
   },
   "LICENSE.md": {
-    "sha256": "2d0c6dabe427609a9321a96f30044da151dbdc01e50417dca2a30bc02bd0deae",
-    "bytes": 602
+    "sha256": "dd811ca476f82dbdce2803d88dc88507a17b04af92dc9c06613ac5018d95e142",
+    "bytes": 712
   },
   "LICENSES/LRFormer-Apache-2.0.txt": {
     "sha256": "999653972605f20fbb00a03a0a36d3e4331b9d158d8e5449887f33e4f581154f",
@@ -128,8 +128,8 @@
     "bytes": 295
   },
   "README.md": {
-    "sha256": "528fbb82969dd37f6de5701e098ccd566f4ac295c047e04582568ecc336dbf3f",
-    "bytes": 4974
+    "sha256": "dc36a79559944d97f665f55f5488b188ef8165866353025f3642af521374b8a9",
+    "bytes": 5058
   },
   "README_ZH.md": {
     "sha256": "fdc61b828f7444de16f3193d562229cffe98ed855d64aea0fe9b5d5cb11935bc",
@@ -274,5 +274,9 @@
   "verify_release.py": {
     "sha256": "928c1a498d1d6e59c395be6d5e1f2924d7ef1ee1f80b096bf9cf9a113ed8a1d2",
     "bytes": 988
+  },
+  "LICENSE": {
+    "sha256": "5c9817c129b98e7bb966bca028c43c19107102ef8e03fe799bffb4354f4ef015",
+    "bytes": 11356
   }
 }
