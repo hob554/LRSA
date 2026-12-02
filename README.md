@@ -60,4 +60,4 @@ Raw scans, pretrained checkpoints, feature caches, score-map arrays and unpublis
 
 [LRFormer](https://github.com/yuhuan-wu/LRFormer), [Torchvision Swin-T](https://github.com/pytorch/vision/blob/v0.23.0/torchvision/models/swin_transformer.py), [3D-ADS / BTF](https://github.com/eliahuhorwitz/3D-ADS), and the [MVTec 3D-AD dataset](https://www.mvtec.com/company/research/datasets/mvtec-3d-ad) are credited in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). The README organization was informed by the [official PatchCore repository](https://github.com/amazon-science/patchcore-inspection).
 
-Original project licensing and manuscript author metadata have not yet been assigned by the author. Third-party terms remain applicable; see [LICENSE.md](LICENSE.md).
+Original source code and project-authored configuration files are licensed under Apache-2.0. Third-party components retain their applicable terms. See [LICENSE](LICENSE), [LICENSE.md](LICENSE.md), and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
